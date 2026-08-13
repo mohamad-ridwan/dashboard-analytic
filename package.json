@@ -2,7 +2,10 @@
   "name": "@dashboard-analytic/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "dev:dashboard": "nx dev @dashboard-analytic/dashboard-analytic",
+    "dev:selected": "nx run-many -t dev -p @dashboard-analytic/dashboard-analytic --parallel=1"
+  },
   "private": true,
   "dependencies": {
     "next": "~16.1.6",
